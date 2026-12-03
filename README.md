@@ -62,4 +62,4 @@ Reproduction was performed on a **self-hosted instance built from the official v
 
 ## Credit
 
-Discovered and reported by **ShiJie Li**.
+Discovered and reported by **Grant Owen**.
